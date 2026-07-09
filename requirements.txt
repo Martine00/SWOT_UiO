@@ -1,0 +1,13 @@
+xarray
+numpy
+matplotlib
+cartopy
+geopandas
+shapely
+pyinterp
+dask
+numba
+altimetry-downloader-aviso
+altimetry-io
+files-collections
+ipykernel
