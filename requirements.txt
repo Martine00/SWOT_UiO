@@ -6,6 +6,7 @@ geopandas
 shapely
 pyinterp
 dask
+#distributed
 numba
 altimetry-downloader-aviso
 altimetry-io

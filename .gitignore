@@ -1,2 +1,6 @@
 /.venv
 .venv/
+/SWOT_data/test
+/SWOT/data/test/crop
+*.nc
+*_ingvild.ipynb
